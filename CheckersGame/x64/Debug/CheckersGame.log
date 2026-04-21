@@ -1,0 +1,6 @@
+﻿  CheckersGame.cpp
+C:\Users\HP\Desktop\CheckersGame\CheckersGame.cpp(303,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\Desktop\CheckersGame\CheckersGame.cpp(311,81): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\Desktop\CheckersGame\CheckersGame.cpp(311,66): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\HP\Desktop\CheckersGame\CheckersGame.cpp(311,42): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  CheckersGame.vcxproj -> C:\Users\HP\Desktop\CheckersGame\x64\Debug\CheckersGame.exe

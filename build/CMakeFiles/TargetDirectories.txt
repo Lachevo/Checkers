@@ -1,0 +1,2 @@
+/home/lachevo/CS/CheckersGame/build/CMakeFiles/edit_cache.dir
+/home/lachevo/CS/CheckersGame/build/CMakeFiles/rebuild_cache.dir

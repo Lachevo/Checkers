@@ -1,0 +1,6 @@
+C:\Users\HP\Desktop\New folder\CheckersGame\x64\Debug\raylib.dll
+C:\Users\HP\Desktop\New folder\CheckersGame\x64\Debug\glfw3.dll
+C:\Users\HP\Desktop\New folder\CheckersGame\CheckersGame\x64\Debug\Checkers.398EDB56.Up2Date
+C:\Users\HP\Desktop\CheckersGame\x64\Debug\raylib.dll
+C:\Users\HP\Desktop\CheckersGame\x64\Debug\glfw3.dll
+C:\Users\HP\Desktop\CheckersGame\CheckersGame\x64\Debug\Checkers.398EDB56.Up2Date
